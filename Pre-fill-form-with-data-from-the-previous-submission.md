@@ -1,3 +1,5 @@
+> use with FormRenderer 0.4.x
+
 ```javascript
 var PrefillFormRenderer = FormRenderer.extend({
   // Restore existing values
