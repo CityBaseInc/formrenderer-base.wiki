@@ -1,5 +1,7 @@
 Uses the Code for America NAICS API: https://github.com/codeforamerica/naics-api
 
+Live demo: http://output.jsbin.com/koqerozumu
+
 ### Add the Selectize libraries
 
 ```html
